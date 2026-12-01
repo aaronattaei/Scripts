@@ -19,16 +19,6 @@
       "L"
     ]
   },
-  "https://www.shopfinalcut.com/en/product/moose-knuckles-stirling-fox-fur-trim-parka-20174157047": {
-    "name": "Moose Knuckles Stirling Fox Fur-Trim Parka",
-    "sale_price": "$974.99",
-    "original_price": "$1395.00",
-    "sizes": [
-      "S",
-      "M",
-      "L"
-    ]
-  },
   "https://www.shopfinalcut.com/en/product/moorer-2-in-1-hooded-parka-20198293075": {
     "name": "Moorer 2-in-1 Hooded Parka",
     "sale_price": "$2499.99",
@@ -83,6 +73,16 @@
     "name": "Moose Knuckles Gold Series Stag Lake Fox Fur-Trim Parka",
     "sale_price": "$1064.99",
     "original_price": "$1524.00",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ]
+  },
+  "https://www.shopfinalcut.com/en/product/moose-knuckles-stirling-fox-fur-trim-parka-20174157047": {
+    "name": "Moose Knuckles Stirling Fox Fur-Trim Parka",
+    "sale_price": "$974.99",
+    "original_price": "$1395.00",
     "sizes": [
       "S",
       "M",
